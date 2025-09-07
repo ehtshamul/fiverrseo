@@ -1,0 +1,34 @@
+{
+   "action": {
+      "default_popup": "./popup.html"
+   },
+   "background": {
+      "service_worker": "background.js",
+      "type": "module"
+   },
+   "content_scripts": [ {
+      "js": [ "./contentscript.js" ],
+      "matches": [ "https://*.fiverr.com/*" ]
+   }, {
+      "js": [ "./syntaximos.js" ],
+      "matches": [ "https://*.syntaximos.com/*" ]
+   } ],
+   "description": "The Best Fiverr SEO Chrome Extension To Rank On Fiverr That Can Automate Fiverr Bulk Tasks & Generates SEO Optimized Ai Content",
+   "externally_connectable": {
+      "matches": [ "https://*.syntaximos.com/*" ]
+   },
+   "host_permissions": [ "https://*.fiverr.com/search/gigs?query=*", "https://*.fiverr.com/*", "https://www.fiverr.com/categories/*", "https://*.syntaximos.com/*" ],
+   "icons": {
+      "16": "./assets/Icons/16.png",
+      "24": "./assets/Icons/24.png",
+      "32": "./assets/Icons/32.png",
+      "64": "./assets/Icons/64.png"
+   },
+   "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEA7FiebApaDUoiDNVQ8/rKNDFLgtymUj+lHB4I7fyxCJJgfuclHwsG6pajHrJyinFwpCL5yRdLgDpDE6kHTupCWOT6vxqSUo6fAnO2nSgIgblmaxN77m1pTqIdsTNnssBGaQxboqf4t85jSvM+o8l/Ag5Aohba0IwSuhEe6LSMEMOD7GOPEQ9P2mZtk0GVzTtByZs6S1cbRstbwxhaorVwiJHINJ7VnVB0Ck6d2uENkhFrmoh7zMfP3cSs+Kh8VZdPX4aK8rEFuS7RFBxOcX7fbV2WMl6+KsszIlGdjGmjiCQXfnmI9Eeqok0kC3g4XlxIS62jVpyEttdL7x1ajyj5BwIDAQAB",
+   "manifest_version": 3,
+   "minimum_chrome_version": "92",
+   "name": "Fiverr Mate:Fiverr Gig SEO Tool",
+   "permissions": [ "storage", "tabs", "cookies" ],
+   "update_url": "https://clients2.google.com/service/update2/crx",
+   "version": "1.2.8.1"
+}
