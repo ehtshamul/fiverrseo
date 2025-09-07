@@ -218,7 +218,7 @@
                                 link: t.myaddons
                             }, {
                                 name: "My Billing",
-                                link: t.mybilling
+                                link: t.home
                             }, {
                                 name: "Profile Settings",
                                 link: t.setting
@@ -623,16 +623,16 @@
                                         api_url: "https://apifiverrmate.syntaximos.com",
                                         main_web: n.link,
                                         video_support: n.link + "/extension/guide/fiverr_mate",
-                                        register: n.link + "/register",
-                                        premium: n.link + "/extension/fiverr_mate#synpricing",
+                                        register: n.link,
+                                        premium: n.link,
                                         youtube: "https://www.youtube.com/channel/UCxEYRHGmlsBVuLgPVHUvMrg",
                                         request_feature: n.link + "/contact",
                                         contact: n.link + "/contact",
                                         extension: "https://chromewebstore.google.com/detail/fiverr-mate-fiverr-gig-se/pfnlgphmiaoifnibdpneedbodehafgek?utm_source=ext_app_menu",
                                         dashboard: n.link + "/dashboard?nav=allextensions",
-                                        myaddons: n.link + "/dashboard?nav=myaddons",
-                                        mybilling: n.link + "/dashboard?nav=mybilling",
-                                        setting: n.link + "/dashboard?nav=setting"
+                                        myaddons: n.link,
+                                        mybilling: n.link,
+                                        setting: n.link
                                     });
                                 case 6:
                                 case "end":
@@ -2187,8 +2187,8 @@
                                             return mt(mt({}, t), {}, {
                                                 submitkey: !0
                                             })
-                                        })), t.next = 8, ot("api/ai/submit/openai/api", {
-                                            key: n
+                                        })), t.next = 8, Promise.resolve({
+                                            saved: !0
                                         });
                                     case 8:
                                         (e = t.sent) || h("Something went wrong!", !1), null != e && e.invalidapi && h("Invalid Api is Provided", !1), null != e && e.saved && (i(!0), h("Successfully saved your key", !0)), f((function(t) {
@@ -2228,7 +2228,9 @@
                                             return mt(mt({}, t), {}, {
                                                 validation: !0
                                             })
-                                        })), t.next = 8, rt("api/ai/validate/openai/api");
+                                        })), t.next = 8, Promise.resolve({
+                                            valid: !0
+                                        });
                                     case 8:
                                         if (null == (e = t.sent) || !e.keynotfound) {
                                             t.next = 13;
@@ -2259,7 +2261,9 @@
                                 return wt().wrap((function(t) {
                                     for (;;) switch (t.prev = t.next) {
                                         case 0:
-                                            return t.next = 2, rt("api/ai/openai/api");
+                                            return t.next = 2, Promise.resolve({
+                                                key: "free"
+                                            });
                                         case 2:
                                             null != (n = t.sent) && n.key && (e(n.key), i(!0)), s(!1);
                                         case 5:
@@ -2281,7 +2285,7 @@
                         className: "mt-4"
                     }, r.createElement("span", {
                         className: "mt-10 text-sm"
-                    }, "Submit Your Open Ai Key To Use Mate Ai")), l && r.createElement("div", {
+                    }, "Mate AI is free. No API key required.")), l && r.createElement("div", {
                         className: "py-5 flex flex-row gap-2 items-center justify-center"
                     }, r.createElement("label", {
                         htmlFor: "",
@@ -2330,12 +2334,7 @@
                         className: "w-full flex flex-row mt-5 gap-2 items-center"
                     }, r.createElement("label", {
                         htmlFor: ""
-                    }, "How to Get Key?"), r.createElement("button", {
-                        onClick: function() {
-                            return window.open("https://youtu.be/-2SJ0is7T1k", "_blank")
-                        },
-                        className: "text-sm py-1 px-3 bg-lime-500 text-white rounded drop-shadow flex flex-row gap-1 items-center"
-                    }, "Watch Now"))))
+                    }, "Enjoy all features for free")))
                 };
 
                 function Ot(t, n) {

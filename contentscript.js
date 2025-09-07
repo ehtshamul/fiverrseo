@@ -2482,16 +2482,16 @@
                                         api_url: "https://apifiverrmate.syntaximos.com",
                                         main_web: t.link,
                                         video_support: t.link + "/extension/guide/fiverr_mate",
-                                        register: t.link + "/register",
-                                        premium: t.link + "/extension/fiverr_mate#synpricing",
+                                        register: t.link,
+                                        premium: t.link,
                                         youtube: "https://www.youtube.com/channel/UCxEYRHGmlsBVuLgPVHUvMrg",
                                         request_feature: t.link + "/contact",
                                         contact: t.link + "/contact",
                                         extension: "https://chromewebstore.google.com/detail/fiverr-mate-fiverr-gig-se/pfnlgphmiaoifnibdpneedbodehafgek?utm_source=ext_app_menu",
                                         dashboard: t.link + "/dashboard?nav=allextensions",
-                                        myaddons: t.link + "/dashboard?nav=myaddons",
-                                        mybilling: t.link + "/dashboard?nav=mybilling",
-                                        setting: t.link + "/dashboard?nav=setting"
+                                        myaddons: t.link,
+                                        mybilling: t.link,
+                                        setting: t.link
                                     });
                                 case 6:
                                 case "end":
@@ -2931,7 +2931,7 @@
                                         case 2:
                                             return f(!0), e.next = 5, (0, s.A)();
                                         case 5:
-                                            t = e.sent, window.open(t.premium, "_blank"), f(!1);
+                                            t = e.sent, f(!1);
                                         case 8:
                                         case "end":
                                             return e.stop()
@@ -52363,7 +52363,7 @@
                                 case 2:
                                     return n(!0), e.next = 5, (0, Ee.A)();
                                 case 5:
-                                    t = e.sent, window.open(t.premium, "_blank"), n(!1);
+                                    t = e.sent, n(!1);
                                 case 8:
                                 case "end":
                                     return e.stop()
